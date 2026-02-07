@@ -1,0 +1,2 @@
+FLASK_APP=medix.py
+FLASK_DEBUG=1

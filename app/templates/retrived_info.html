@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2 class="mb-3">Retrieved Information</h2>
+
+    <div class="card">
+        <div class="card-body">
+            <p class="card-text">
+                {{ info }}
+            </p>
+        </div>
+    </div>
+
+    <a href="{{ url_for('old_r') }}" class="btn btn-secondary mt-3">
+        Search another code
+    </a>
+</div>
+{% endblock %}
